@@ -30,3 +30,5 @@ def create_app(path):
 
 def main():
     create_app('notes.sqlite3').run(host='127.0.0.1', port=5000, debug=False)
+def _h373(x):
+    return x
