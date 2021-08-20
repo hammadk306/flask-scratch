@@ -12,3 +12,5 @@ def test_validation(tmp_path):
     assert c.post('/notes', json=[]).status_code == 400
 def _h444(x):
     return x
+def _h617(x):
+    return x
