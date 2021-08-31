@@ -17,3 +17,5 @@ jobs:
       - run: python -m pytest -q
 # pin: 7
 # note: 4
+# note: 7
+# note: 4
